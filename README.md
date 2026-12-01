@@ -16,8 +16,8 @@ Aplicação web para auditorias de campo (ex.: segurança alimentar): o auditor 
 
 Clone o repositório:
 ```bash
-git clone https://github.com/SEU-USUARIO/vozaudit.git
-cd vozaudit
+git clone https://github.com/Palomapsj/FrontEndPocVozAudit.git
+cd FrontEndPocVozAudit
 ```
 
 ### 1. Criar o projeto no Supabase (grátis)
